@@ -4,13 +4,13 @@ Incoming request that is passed as the first argument to the middleware (`req`).
 
 ## Properties
 
-### req.incomingMessage
+### `req.incomingMessage`
 
 Type: `readonly http.IncomingMessage`
 
 Underlying [http.IncomingMessage](https://nodejs.org/api/http.html#class-httpincomingmessage) object. Can be used to access lower-level API of `http` Node.js module.
 
-### req.originalUrl
+### `req.originalUrl`
 
 Type: `readonly string`
 
@@ -18,7 +18,7 @@ Original URL of the incoming request.
 
 >Example value: `'http://localhost:8000/api/comments?page=1&limit=10'`
 
-### req.query
+### `req.query`
 
 Type: `readonly Record<string, string | string[] | undefined>`
 
@@ -26,7 +26,7 @@ Request [search params](https://developer.mozilla.org/en-US/docs/Web/API/URL/sea
 
 >Example value: `{ page: '1', limit: '10' }`
 
-### req.body
+### `req.body`
 
 Type: `string | Record<string, any> | undefined`
 
@@ -34,7 +34,7 @@ Incoming request body. `undefined` by default. To parse `req.body`, use [bodyPar
 
 >Example value: `{ firstname: 'John', lastname: 'Doe', email: 'johndoe@example.com', password: '123456' }`
 
-### req.cookies
+### `req.cookies`
 
 Type: `Record<string, string> | undefined`
 
@@ -43,13 +43,13 @@ Incoming request cookies. `undefined` by default. To parse `req.cookies`, use [b
 >Example value: `{ exceeded: 'true' }`
 
 
-### req.files
+### `req.files`
 
 Type: `Record<string, UploadedFile[]> | undefined`
 
 Incoming request uploaded files. `undefined` by default. To parse `req.files`, use [formParser](https://github.com/shelepuginivan/lunatic/wiki/Middlewares#formparser) middleware.
 
-### req.headers
+### `req.headers`
 
 Type: [`http.IncomingHttpHeaders`](https://nodejs.org/api/http.html#messageheaders)
 
@@ -57,19 +57,19 @@ Incoming request headers.
 
 >See [http.IncomingHttpHeaders](https://nodejs.org/api/http.html#messageheaders).
 
-### req.method
+### `req.method`
 
 Type: [`HttpMethod`](https://github.com/shelepuginivan/lunatic/wiki/Types#httpmethod)
 
 Method of incoming request.
 
-### req.params
+### `req.params`
 
 Type: `Record<string, string | string[]>`
 
 Request parameters, parsed from route paths (see [Routing](https://github.com/shelepuginivan/lunatic/wiki/Routing)).
 
-### req.path
+### `req.path`
 
 Type: `string`
 
@@ -99,7 +99,7 @@ app.get('/longer/path/', (req, res) => {
 })
 ```
 
-### req.protocol
+### `req.protocol`
 
 Type: `'http' | 'https'`
 
