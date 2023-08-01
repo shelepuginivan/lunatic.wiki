@@ -32,6 +32,28 @@ export type ApplicationFeature =
 
 >See [App features](https://github.com/shelepuginivan/lunatic/wiki/App-features)
 
+### `CookieOptions`
+
+Object representation of [`Set-Cookie`](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Set-Cookie#attributes) header attributes.
+
+>See [`Request.setCookie`](https://github.com/shelepuginivan/lunatic/wiki/Response#ressetcookiename-string-value-number--string-options-cookieoptions-response).
+
+```typescript
+export type CookieOptions = {
+	domain?: string
+	expires?: string | number
+	httpOnly?: boolean
+	maxAge?: number
+	path?: string
+} & ({
+	sameSite?: 'None'
+	secure: true
+} | {
+	sameSite?: 'Lax' | 'Strict'
+	secure?: boolean
+});
+```
+
 ### `HttpMethod`
 
 HTTP request method.
