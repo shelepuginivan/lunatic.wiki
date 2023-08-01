@@ -4,7 +4,7 @@ Lunatic framework types and interfaces that can be imported.
 
 ## Interfaces
 
-### UploadedFile
+### `UploadedFile`
 
 File uploaded via form.
 
@@ -18,7 +18,7 @@ export interface UploadedFile {
 
 >See [formParser](https://github.com/shelepuginivan/lunatic/wiki/Middlewares#formparser)
 
-## Types
+## `Types`
 
 ### ApplicationFeature
 
@@ -32,7 +32,7 @@ export type ApplicationFeature =
 
 >See [App features](https://github.com/shelepuginivan/lunatic/wiki/App-features)
 
-### HttpMethod
+### `HttpMethod`
 
 HTTP request method.
 
@@ -52,7 +52,7 @@ export type HttpMethod =
 
 >See [Routing](https://github.com/shelepuginivan/lunatic/wiki/Routing)
 
-### NextHandler
+### `NextHandler`
 
 Next middleware. To call next middleware, call `next()` - function of this type, which is 3rd parameter of [`RequestHandler`](https://github.com/shelepuginivan/lunatic/wiki/Types#requesthandler).
 
@@ -62,7 +62,7 @@ export type NextHandler = () => void;
 
 >See [Routing](https://github.com/shelepuginivan/lunatic/wiki/Routing)
 
-### RenderFunction
+### `RenderFunction`
 
 Render function, used to render HTML templates.
 
@@ -72,7 +72,7 @@ export type RenderFunction = (source: string, options?: Record<string, any>) => 
 
 >See: [Template engines](https://github.com/shelepuginivan/lunatic/wiki/Template-engines)
 
-### RequestHandler
+### `RequestHandler`
 
 Request handler function.
 
