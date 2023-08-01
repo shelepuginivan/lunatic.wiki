@@ -66,7 +66,7 @@ After this method, the response cannot send any other header or body, and consid
 
 ### `res.setCookie(name: string, value: number | string, options?: CookieOptions): Response`
 
-Sets a cookie by setting [`Set-Cookie`](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Set-Cookie) response header.
+Sets a cookie by setting [`Set-Cookie`](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Set-Cookie) response header. Second argument `options` of type [`CookieOptions`](https://github.com/shelepuginivan/lunatic/wiki/Types#cookieoptions) specifies `Set-Cookie` header [attributes](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Set-Cookie#attributes).
 
 ### `res.setHeader(name: string, value: number | string | string[]): Response`
 
