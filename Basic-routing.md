@@ -39,3 +39,5 @@ app.delete('/', (_req, res) => {
     res.status(200).json({ message: 'DELETE request' });
 });
 ```
+
+>For more details about routing, see [Routing](https://github.com/shelepuginivan/lunatic/wiki/Routing).
