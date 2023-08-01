@@ -17,7 +17,7 @@ This program starts a server on http://localhost:8000, which accepts `GET /` req
 ## How to run
 
 1. Initialize [Node.js](https://nodejs.org/) project
-2. Install Lunatic (see [Installation guide](Installation.md))
+2. Install Lunatic (see [Installation guide](https://github.com/shelepuginivan/lunatic/wiki/Installation))
 3. Create a file named `main.js` and copy the above program there
 4. Run `node main.js`
 
