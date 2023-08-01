@@ -27,7 +27,7 @@ Lunatic comes bundled with popular middleware "out of the box". You don't need t
 
 `bodyParser` is a middleware allows you to retrieve the body of the request. It supports `text/plain` and `application/json` body types. Other content types, such as `multipart/form-data` will be ignored.
 
-Body object can be accessed with `req.body` property.
+Body object can be accessed with [`req.body`](https://github.com/shelepuginivan/lunatic/wiki/Request#reqbody) property.
 
 ```typescript
 import { bodyParser } from '@shelepuginivan/lunatic';
@@ -60,7 +60,7 @@ app.post('/', (req, res) => {
 app.listen(8000);
 ```
 
-*Note that if request had no `Cookie` HTTP header, `req.cookies` will be `undefined`*.
+*Note that if request had no `Cookie` HTTP header, [`req.cookies`](https://github.com/shelepuginivan/lunatic/wiki/Request#reqcookies) will be `undefined`*.
 
 ### cors
 
@@ -99,7 +99,7 @@ app.listen(8000);
 
 #### CORS options
 
->If you are using TypeScript, you can import interface `CorsOptions`:
+>If you are using TypeScript, you can import interface [`CorsOptions`](https://github.com/shelepuginivan/lunatic/wiki/Types#corsoptions):
 >```typescript
 >import { CorsOptions } from '@shelepuginivan/lunatic';
 >```
@@ -112,28 +112,28 @@ app.listen(8000);
     - `RegExp[]` - allows CORS request for origins, that match one of presented regular expressions
     - `(origin: string) => boolean` - predicate function, should return `true` if CORS is allowed, otherwise `false`
 - `methods` - allowed request methods
-    - `HttpMethod` (HTTP method in **UPPERCASE**, e.g. `'PUT'`, or '*') - specific HTTP method
+    - [`HttpMethod`](https://github.com/shelepuginivan/lunatic/wiki/Types#httpmethod) - specific HTTP method
     - `HttpMethod[]` - array of allowed HTTP methods
 - `allowedHeaders` - allowed request headers
     - `string` - specific header
     - `string[]` - array of allowed headers
 - `credentials`
-    - `boolean` - allow or disallow credentials respectively. Note that if origin is set to `*` (as by default), credentials won't be included (see [article on MDN](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Access-Control-Allow-Origin#directives))
+    - `boolean` - allow or disallow credentials respectively. Note that if origin is set to `*` (as by default), credentials [won't be included](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Access-Control-Allow-Origin#directives)
 - `exposedHeaders` - response headers that can be accessed in browser JavaScript
     - `string` - specific header
     - `string[]` - array of exposed headers
-- `maxAge` - configures `Access-Control-Max-Age` header (see [article on MDN](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Access-Control-Max-Age))
+- `maxAge` - configures [`Access-Control-Max-Age`](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Access-Control-Max-Age) header
     - `number` - (seconds) - `Access-Control-Max-Age` value
 - `corsErrorStatus` - response status if CORS is not allowed for this request. Default: `403`
     - `number` - HTTP status code
-- `preflightSuccessStatus` - response status for preflight OPTIONS requests (see [article on MDN](https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS#preflighted_requests)). Default: `204`
+- `preflightSuccessStatus` - response status for preflight [OPTIONS](https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS#preflighted_requests) request. Default: `204`
     - `number` - HTTP status code
 
 ### formParser
 
 `formParser` is a middleware that parses `multipart/form-data`. Other content types are ignored.
 
-Text input values can be retrieved with `req.body`, and uploaded files with `req.files`.
+Text input values can be retrieved with [`req.body`](https://github.com/shelepuginivan/lunatic/wiki/Request#reqbody), and uploaded files with [`req.files`](https://github.com/shelepuginivan/lunatic/wiki/Request#reqfiles).
 
 ```typescript
 import { formParser, UploadedFile } from '@shelepuginivan/lunatic';
@@ -155,13 +155,13 @@ app.listen(8000);
 
 #### UploadedFile
 
-`UploadedFile` is the interface where files are available for retrieval from a request. It has the following properties:
+[`UploadedFile`](https://github.com/shelepuginivan/lunatic/wiki/Types#uploadedfile) is the interface where files are available for retrieval from a request. It has the following properties:
 
 - `data`: Buffer - content of uploaded file
 - `filename`: string - name of uploaded file
 - `mimetype`: string - MIME-type of uploaded file
 
-*Note that `req.files` proprties are always of type `UploadedFile[]`, even if single file were uploaded. This is done in order to standardize form processing for different queries*.
+*Note that [`req.files`](https://github.com/shelepuginivan/lunatic/wiki/Request#reqfiles) properties are always of type `UploadedFile[]`, even if single file were uploaded. This is done in order to standardize form processing for different queries*.
 
 ### notFound
 
@@ -184,7 +184,6 @@ app.listen(8000);
 ### serveStatic
 
 `serveStatic` is a middleware that allows to send static files from specified directory.
-
 
 ```typescript
 import { serveStatic } from '@shelepuginivan/lunatic';
@@ -229,7 +228,7 @@ app.listen(8000);
 
 #### ServeStaticOptions
 
->If you are using TypeScript, you can import interface `ServeStaticOptions`:
+>If you are using TypeScript, you can import interface [`ServeStaticOptions`](https://github.com/shelepuginivan/lunatic/wiki/Types#servestaticoptions):
 >```typescript
 >import { ServeStaticOptions } from '@shelepuginivan/lunatic';
 >```
@@ -238,7 +237,7 @@ app.listen(8000);
     - `'allow'` - respond with `200 OK` status and send dotfile
     - `'forbid'` - respond with `403 Forbidden` status and not send dotfile
     - `'ignore'` - respond with `404 Not Found` status and not send dotfile, i.e. act like file does not exist
-- `etag` - allow or disable `ETag` header (see [article on MDN](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/ETag)). Default: `true`
+- `etag` - allow or disable [`ETag`](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/ETag) header. Default: `true`
     - `boolean` - allow or disable `ETag` header respectively
 
     *Technical info: ETag value is set to hash of file last modified date*
@@ -246,5 +245,5 @@ app.listen(8000);
 - `index` - how should server respond if request path is a directory. Default: `'index.html'`.
     - `string` - certain filename that should be sent
     - `false` - set if you want to disable index files at all
-- `lastModified` - allow or disable `Last-Modifies` header (last file modification date, see [article on MDN](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Last-Modified))
+- `lastModified` - allow or disable [`Last-Modified`](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Last-Modified) header. Default: `true`
    - `boolean` - allow or disable `Last-Modified` header respectively
