@@ -13,7 +13,7 @@ app.renderer(render);
 
 ## app.renderer
 
-`app.renderer()` is a method of `LunaticServer` which accepts RenderFunction - a function of the following signature:
+[`app.renderer()`](https://github.com/shelepuginivan/lunatic/wiki/LunaticServer#apprendererrenderfunction-renderfunction-lunaticserver) is a method of [`LunaticServer`](https://github.com/shelepuginivan/lunatic/wiki/LunaticServer) which accepts [`RenderFunction`](https://github.com/shelepuginivan/lunatic/wiki/Types#renderfunction) - a function of the following signature:
 
 ```typescript
 export type RenderFunction = (source: string, options?: Record<string, any>) => string
@@ -28,7 +28,7 @@ Parameters:
 
 ## Rendering template
 
-To render template, you can use methods `Response.render()` and `Response.renderFile()`.
+To render template, you can use methods [`Response.render()`](https://github.com/shelepuginivan/lunatic/wiki/Response#resrendersource-string-options-recordstring-unknown-promisevoid) and [`Response.renderFile()`](https://github.com/shelepuginivan/lunatic/wiki/Response#resrenderfilepath-string-options-recordstring-unknown-promisevoid).
 
 ```typescript
 import { LunaticServer } from '@shelepuginivan/lunatic';
