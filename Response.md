@@ -36,7 +36,7 @@ Removes response header.
 
 ### `res.removeHeaders(headers: string[]): Response`
 
-Removes multiple headers by calling [`res.removeHeader()`](https://github.com/shelepuginivan/lunatic/wiki/Response#removeheader) for every specified header.
+Removes multiple headers by calling [`res.removeHeader()`](https://github.com/shelepuginivan/lunatic/wiki/Response#resremoveheadername-string-response) for every specified header.
 
 ### `res.render(source: string, options?: Record<string, unknown>): Promise<void>`
 
@@ -74,7 +74,7 @@ Sets response header.
 
 ### `res.setHeaders(headers: Record<string, number | string | string[]>): Response`
 
-Sets multiple response headers by calling [`res.setHeader()`](https://github.com/shelepuginivan/lunatic/wiki/Response#setheader) for every specified header.
+Sets multiple response headers by calling [`res.setHeader()`](https://github.com/shelepuginivan/lunatic/wiki/Response#ressetheadername-string-value-number--string--string-response) for every specified header.
 
 ### `res.status(status: number): Response`
 
