@@ -4,7 +4,7 @@ App features are settings that slightly modify app behavior.
 
 ## Toggle app features
 
-You can enable, disable and toggle different app features with methods `app.enable()`, `app.disable()` and `app.toggle()` respectively. These are methods of `LunaticServer` class.
+You can enable, disable and toggle different app features with [`LunaticServer`](https://github.com/shelepuginivan/lunatic/wiki/LunaticServer) methods [`app.enable()`](https://github.com/shelepuginivan/lunatic/wiki/LunaticServer#appenablefeature-applicationfeature-lunaticserver), [`app.disable()`](https://github.com/shelepuginivan/lunatic/wiki/LunaticServer#appdisablefeature-applicationfeature-lunaticserver) and [`app.toggle()`](https://github.com/shelepuginivan/lunatic/wiki/LunaticServer#apptogglefeature-applicationfeature-lunaticserver) respectively.
 
 ```typescript
 import { LunaticServer } from '@shelepuginivan/lunatic';
@@ -16,7 +16,7 @@ app.disable('x-powered-by')    // disables X-Powered-By header which is set by d
 
 ## List of app features:
 
->If you are using TypeScript, you can import type `ApplicationFeature`:
+>If you are using TypeScript, you can import type [`ApplicationFeature`](https://github.com/shelepuginivan/lunatic/Types#applicationfeature):
 >```typescript
 >import { ApplicationFeature } from '@shelepuginivan/lunatic';
 >```
