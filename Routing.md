@@ -2,8 +2,8 @@
 
 >For an introduction, see [Basic routing](https://github.com/shelepuginivan/lunatic/wiki/Basic-routing).
 
-Routes are defined with methods of LunaticServer (and Router) class, for example `app.get()` for `GET` requests, `app.post()` for `POST` requests etc.
-You can also use method `app.use()` to handle all request methods.
+Routes are defined with methods of LunaticServer (and Router) class, for example [`app.get()`](https://github.com/shelepuginivan/lunatic/wiki/Router#routergetarg1-string--requesthandler--router-arg2-requesthandler--router-router) for `GET` requests, [`app.post()`](https://github.com/shelepuginivan/lunatic/wiki/Router#routerpostarg1-string--requesthandler--router-arg2-requesthandler--router-router) for `POST` requests etc.
+You can also use method [`app.use()`](https://github.com/shelepuginivan/lunatic/wiki/Router#routerusearg1-string--requesthandler--router-arg2-requesthandler--router-router) to handle all request methods.
 
 These methods accepts route and handler. Route is a path of incoming request, and handler is a function that is called when request is handled. Here is very basic route example:
 
@@ -31,12 +31,12 @@ app.post('/route', (req, res) => {
 });
 ```
 
-You can use `app.use()` method to handle all HTTP methods:
+You can use [`app.use()`](https://github.com/shelepuginivan/lunatic/wiki/Router#routerusearg1-string--requesthandler--router-arg2-requesthandler--router-router) method to handle all HTTP methods:
 
 ```typescript
 app.use('/route', (req, res, next) => {
     console.log('I don\'t know what the method was handled...');
-    next()    // call next handler
+    next();    // call next handler
 });
 ```
 
@@ -105,7 +105,7 @@ app.get('/admin/*', (_req, res) => {
 
 ## Route parameters
 
-Route parameters can be accessed with `req.params`:
+Route parameters can be accessed with [`req.params`](https://github.com/shelepuginivan/lunatic/wiki/Request#reqparams):
 
 ```typescript
 app.get('/docs/:topic', (req, res) => {
@@ -119,11 +119,11 @@ app.get('/multiple/...parameters', (req, res) => {
 });
 ```
 
-Note that `*` token does not add any property in `req.params`.
+Note that `*` token does not add any property in [`req.params`](https://github.com/shelepuginivan/lunatic/wiki/Request#reqparams).
 
 ## Router
 
-In addition to `RequestHandler` (i.e. a handler function as in examples above), request methods accepts `Router`. Router is a class of Lunatic framework which acts similarly a `LunaticServer`. In fact, `LunaticServer` extends `Router` with additional methods.
+In addition to [`RequestHandler`](https://github.com/shelepuginivan/lunatic/wiki/Types#requesthandler) (i.e. a handler function as in examples above), request methods accepts [`Router`](https://github.com/shelepuginivan/lunatic/wiki/Router). Router is a class of Lunatic framework which acts similarly a [`LunaticServer`](https://github.com/shelepuginivan/lunatic/wiki/LunaticServer). In fact, `LunaticServer` extends `Router` with additional methods.
 
 You can use router as in example below:
 
@@ -143,7 +143,7 @@ In this example, when request is coming to `/router` or `/router/*` *(note that 
 
 You can also nest routers in each other:
 
-```
+```typescript
 const router = new Router();
 const innerRouter = new Router()
 
