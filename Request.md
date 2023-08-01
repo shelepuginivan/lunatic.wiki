@@ -51,7 +51,7 @@ Incoming request uploaded files. `undefined` by default. To parse `req.files`, u
 
 ### req.headers
 
-Type: `http.IncomingHttpHeaders`
+Type: [`http.IncomingHttpHeaders`](https://nodejs.org/api/http.html#messageheaders)
 
 Incoming request headers.
 
@@ -59,7 +59,7 @@ Incoming request headers.
 
 ### req.method
 
-Type: `HttpMethod`
+Type: [`HttpMethod`](https://github.com/shelepuginivan/lunatic/wiki/Types#httpmethod)
 
 Method of incoming request.
 
