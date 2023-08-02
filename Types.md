@@ -26,8 +26,9 @@ Application features that can be enabled, disabled and toggled.
 
 ```typescript
 export type ApplicationFeature =
-	| 'auto-head-handler'
-	| 'x-powered-by'
+    | '500-on-error'
+    | 'auto-head-handler'
+    | 'x-powered-by'    
 ```
 
 >See [App features](https://github.com/shelepuginivan/lunatic/wiki/App-features)
@@ -40,17 +41,17 @@ Object representation of [`Set-Cookie`](https://developer.mozilla.org/en-US/docs
 
 ```typescript
 export type CookieOptions = {
-	domain?: string
-	expires?: string | number
-	httpOnly?: boolean
-	maxAge?: number
-	path?: string
+    domain?: string
+    expires?: string | number
+    httpOnly?: boolean
+    maxAge?: number
+    path?: string
 } & ({
-	sameSite?: 'None'
-	secure: true
+    sameSite?: 'None'
+    secure: true
 } | {
-	sameSite?: 'Lax' | 'Strict'
-	secure?: boolean
+    sameSite?: 'Lax' | 'Strict'
+    secure?: boolean
 });
 ```
 
@@ -60,16 +61,16 @@ HTTP request method.
 
 ```typescript
 export type HttpMethod =
-	| 'GET'
-	| 'HEAD'
-	| 'POST'
-	| 'PUT'
-	| 'DELETE'
-	| 'CONNECT'
-	| 'OPTIONS'
-	| 'TRACE'
-	| 'PATCH'
-	| '*'
+    | 'GET'
+    | 'HEAD'
+    | 'POST'
+    | 'PUT'
+    | 'DELETE'
+    | 'CONNECT'
+    | 'OPTIONS'
+    | 'TRACE'
+    | 'PATCH'
+    | '*'
 ```
 
 >See [Routing](https://github.com/shelepuginivan/lunatic/wiki/Routing)
