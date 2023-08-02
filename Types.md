@@ -20,7 +20,7 @@ export interface UploadedFile {
 
 ## `Types`
 
-### ApplicationFeature
+### `ApplicationFeature`
 
 Application features that can be enabled, disabled and toggled.
 
