@@ -10,9 +10,9 @@ File uploaded via form.
 
 ```typescript
 export interface UploadedFile {
-	data: Buffer
-	filename: string
-	mimetype: string
+    data: Buffer
+    filename: string
+    mimetype: string
 }
 ```
 
