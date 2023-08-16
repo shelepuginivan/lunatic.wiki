@@ -18,7 +18,7 @@ export interface UploadedFile {
 
 >See [formParser](https://github.com/shelepuginivan/lunatic/wiki/Middlewares#formparser)
 
-## `Types`
+## Types
 
 ### `ApplicationFeature`
 
