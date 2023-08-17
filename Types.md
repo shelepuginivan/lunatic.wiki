@@ -10,14 +10,14 @@ Lunatic framework types and interfaces that can be imported.
 
 ```typescript
 export interface CorsOptions {
-	allowedHeaders?: string | string[]
-	corsErrorStatus?: number
-	credentials?: boolean
-	exposedHeaders?: string | string[]
-	maxAge?: number
-	methods?: HttpMethod | HttpMethod[]
-	origin?: | boolean | string | string[] | RegExp | RegExp[] | ((origin: string) => boolean)
-	preflightSuccessStatus?: number
+    allowedHeaders?: string | string[]
+    corsErrorStatus?: number
+    credentials?: boolean
+    exposedHeaders?: string | string[]
+    maxAge?: number
+    methods?: HttpMethod | HttpMethod[]
+    origin?: | boolean | string | string[] | RegExp | RegExp[] | ((origin: string) => boolean)
+    preflightSuccessStatus?: number
 }
 ```
 
