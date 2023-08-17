@@ -4,6 +4,23 @@ Lunatic framework types and interfaces that can be imported.
 
 ## Interfaces
 
+### `CorsOptions`
+
+[CORS](https://github.com/shelepuginivan/lunatic/wiki/Middlewares#cors) middleware options.
+
+```typescript
+export interface CorsOptions {
+	allowedHeaders?: string | string[]
+	corsErrorStatus?: number
+	credentials?: boolean
+	exposedHeaders?: string | string[]
+	maxAge?: number
+	methods?: HttpMethod | HttpMethod[]
+	origin?: | boolean | string | string[] | RegExp | RegExp[] | ((origin: string) => boolean)
+	preflightSuccessStatus?: number
+}
+```
+
 ### `UploadedFile`
 
 File uploaded via form.
