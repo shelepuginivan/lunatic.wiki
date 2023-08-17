@@ -21,6 +21,19 @@ export interface CorsOptions {
 }
 ```
 
+### `ServeStaticOptions`
+
+[`serveStatic`](https://github.com/shelepuginivan/lunatic/wiki/Middlewares#servestatic) middleware options.
+
+```
+export interface ServeStaticOptions {
+    dotfiles?: 'allow' | 'forbid' | 'ignore'
+    etag?: boolean
+    index?: string | false
+    lastModified?: boolean
+}
+```
+
 ### `UploadedFile`
 
 File uploaded via form.
