@@ -12,6 +12,14 @@ Where:
 - PATH (optional) - request path (`/`, `/api` ...)
 - HANDLER - either Router or RequestHandler
 
+## Request handler
+
+Request handler (of type `RequestHandler`) is a function that accepts 3 arguments:
+
+- `req`: [`Request`](https://github.com/shelepuginivan/lunatic/wiki/Request) - incoming HTTP request
+- `res`: [`Response`](https://github.com/shelepuginivan/lunatic/wiki/Response) - server HTTP response
+- `next`: [`NextHandler`](https://github.com/shelepuginivan/lunatic/wiki/Types#nexthandler) - next RequestHandler, which can be called in the current one
+
 ## Examples
 
 Here are simple routing examples. You can add them in your [Hello World app](https://github.com/shelepuginivan/lunatic/wiki/Hello-World!):
