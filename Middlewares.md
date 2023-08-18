@@ -17,11 +17,21 @@ const myMiddleware: RequestHandler = (req, _res, next) => {
 app.use(myMiddleware);
 ```
 
-You can specify request method and path that certain middleware should handle, see [Routing](https://github.com/shelepuginivan/lunatic/wiki/Routing).
+You can specify request method and path that certain middleware should handle (see [Routing](https://github.com/shelepuginivan/lunatic/wiki/Routing)):
+
+```typescript
+import { RequestHandler } from '@shelepuginivan/lunatic';
+
+const blockTrace: RequestHandler = (_req, res) => {
+    res.status(405).json({ message: 'TRACE is not allowed' });
+}
+
+app.trace(blockTrace);    // blocks all TRACE requests
+```
 
 ## Built-in middlewares
 
-Lunatic comes bundled with popular middleware "out of the box". You don't need to install any package, just import them.
+Lunatic comes bundled with commonly used middleware "out of the box". You don't need to install any package, just import them.
 
 ### bodyParser
 
