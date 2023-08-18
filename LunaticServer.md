@@ -6,7 +6,17 @@
 
 ### `constructor(httpServer?: http.Server)`
 
-Creates new `LunaticServer` instance. You can specify underlying [`http.Server`](https://nodejs.org/api/http.html#class-httpserver), for example, to use https protocol or for integration with other frameworks, such as [Socket.io](https://socket.io/).
+Creates new `LunaticServer` instance. You can specify underlying [`http.Server`](https://nodejs.org/api/http.html#class-httpserver), for example, to use https protocol or for integration with other frameworks, such as [Socket.io](https://socket.io/):
+
+```typescript
+import { LunaticServer } from '@shelepuginivan/lunatic';
+import { createServer } from 'http';
+import { Server } from 'socket.io';
+
+const app = new LunaticServer();
+const httpServer = createServer(app.callback);
+const io = new Server(httpServer);
+```
 
 ### `app.callback(req: IncomingMessage, res: ServerResponse): void`
 
