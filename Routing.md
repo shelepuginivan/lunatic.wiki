@@ -71,13 +71,13 @@ app.get((_req, res, next) => {
 });
 ```
 
-### Dynamic routes
+### Dynamic paths
 
 Lunatic supports dynamic route paths. The route matching system is custom, and it has similarities to [Next.js](https://nextjs.org/):
 
-- `*` char matches **all** routes
-- `:<param_name>` matches a single part of request path
-- `...<params_arr>` matches multiple parts of request path
+- `*` - matches all paths, except for an empty one
+- `:<param_name>` - matches a single part of request path
+- `...<params_arr>` - matches multiple parts of request path
 
 Here are some examples:
 
@@ -97,7 +97,7 @@ app.get('/...arr', (req, res) => {
 
 // Handles GET /admin/*
 // e.g. /admin/drop_database, /admin/sudo/rm_rf
-// but NOT /admin
+// but NOT /admin, because `*` does not match the empty path
 app.get('/admin/*', (_req, res) => {
      res.status(501).end();
 });
