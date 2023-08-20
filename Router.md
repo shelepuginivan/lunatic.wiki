@@ -14,6 +14,9 @@ Class that specifies used middlewares.
 
 `router.use(path: string, handler: RequestHandler | Router): Router`
 
+- `path`: `string` - request path
+- `handler`: `RequestHandler | Router` - request handler function or a router
+
 Adds middleware that matches any request method.
 
 ### `router.get(arg1: string | RequestHandler | Router, arg2?: RequestHandler | Router): Router`
@@ -23,6 +26,9 @@ Adds middleware that matches any request method.
 `router.get(handler: RequestHandler | Router): Router`
 
 `router.get(path: string, handler: RequestHandler | Router): Router`
+
+- `path`: `string` - request path
+- `handler`: `RequestHandler | Router` - request handler function or a router
 
 Adds middleware that matches GET request method.
 
@@ -34,6 +40,9 @@ Adds middleware that matches GET request method.
 
 `router.post(path: string, handler: RequestHandler | Router): Router`
 
+- `path`: `string` - request path
+- `handler`: `RequestHandler | Router` - request handler function or a router
+
 Adds middleware that matches POST request method.
 
 ### `router.put(arg1: string | RequestHandler | Router, arg2?: RequestHandler | Router): Router`
@@ -43,6 +52,9 @@ Adds middleware that matches POST request method.
 `router.put(handler: RequestHandler | Router): Router`
 
 `router.put(path: string, handler: RequestHandler | Router): Router`
+
+- `path`: `string` - request path
+- `handler`: `RequestHandler | Router` - request handler function or a router
 
 Adds middleware that matches PUT method.
 
@@ -54,6 +66,9 @@ Adds middleware that matches PUT method.
 
 `router.delete(path: string, handler: RequestHandler | Router): Router`
 
+- `path`: `string` - request path
+- `handler`: `RequestHandler | Router` - request handler function or a router
+
 Adds middleware that matches DELETE method.
 
 ### `router.connect(arg1: string | RequestHandler | Router, arg2?: RequestHandler | Router): Router`
@@ -63,6 +78,9 @@ Adds middleware that matches DELETE method.
 `router.connect(handler: RequestHandler | Router): Router`
 
 `router.connect(path: string, handler: RequestHandler | Router): Router`
+
+- `path`: `string` - request path
+- `handler`: `RequestHandler | Router` - request handler function or a router
 
 Adds middleware that matches CONNECT method. Note that this method can have more complex implementation than other `Router` methods. For more details, see [`CONNECT`](https://developer.mozilla.org/en-US/docs/Web/HTTP/Methods/CONNECT) HTTP method.
 
@@ -74,6 +92,9 @@ Adds middleware that matches CONNECT method. Note that this method can have more
 
 `router.options(path: string, handler: RequestHandler | Router): Router`
 
+- `path`: `string` - request path
+- `handler`: `RequestHandler | Router` - request handler function or a router
+
 Adds middleware that matches OPTIONS method.
 
 ### `router.trace(arg1: string | RequestHandler | Router, arg2?: RequestHandler | Router): Router`
@@ -84,6 +105,9 @@ Adds middleware that matches OPTIONS method.
 
 `router.trace(path: string, handler: RequestHandler | Router): Router`
 
+- `path`: `string` - request path
+- `handler`: `RequestHandler | Router` - request handler function or a router
+
 Adds middleware that matches TRACE method.
 
 ### `router.patch(arg1: string | RequestHandler | Router, arg2?: RequestHandler | Router): Router`
@@ -93,5 +117,8 @@ Adds middleware that matches TRACE method.
 `router.patch(handler: RequestHandler | Router): Router`
 
 `router.patch(path: string, handler: RequestHandler | Router): Router`
+
+- `path`: `string` - request path
+- `handler`: `RequestHandler | Router` - request handler function or a router
 
 Adds middleware that matches PATCH method.
