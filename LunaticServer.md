@@ -6,6 +6,8 @@
 
 ### `constructor(httpServer?: http.Server)`
 
+- `httpServer`: [`http.Server`](https://nodejs.org/api/http.html#class-httpserver) - underlying HTTP server
+
 Creates new `LunaticServer` instance. You can specify underlying [`http.Server`](https://nodejs.org/api/http.html#class-httpserver), for example, to use https protocol or for integration with other frameworks, such as [Socket.io](https://socket.io/):
 
 ```typescript
@@ -18,7 +20,10 @@ const httpServer = createServer(app.callback);
 const io = new Server(httpServer);
 ```
 
-### `app.callback(req: IncomingMessage, res: ServerResponse): void`
+### `app.callback(req: http.IncomingMessage, res: http.ServerResponse): void`
+
+- `req`: [`http.IncomingMessage`](https://nodejs.org/api/http.html#class-httpincomingmessage) - incoming request
+- `res`: [`http.ServerResponse`](https://nodejs.org/api/http.html#class-httpserverresponse) - server response
 
 Callback function that handles requests. This method can be passed in different methods and constructors, e.g. in [`http.Server`](https://nodejs.org/api/http.html#class-httpserver) constructor:
 
@@ -32,17 +37,19 @@ const httpServer = new Server(app.callback);
 
 ### `app.disable(feature: ApplicationFeature): LunaticServer`
 
-Disables specified [app feature](https://github.com/shelepuginivan/lunatic/wiki/App-features).
+- `feature`: [`ApplicationFeature`](https://github.com/shelepuginivan/lunatic/wiki/Types#applicationfeature) - feature to be disabled
 
->See: [`ApplicationFeature`](https://github.com/shelepuginivan/lunatic/wiki/Types#applicationfeature).
+Disables specified [app feature](https://github.com/shelepuginivan/lunatic/wiki/App-features).
 
 ### `app.enable(feature: ApplicationFeature): LunaticServer`
 
+- `feature`: [`ApplicationFeature`](https://github.com/shelepuginivan/lunatic/wiki/Types#applicationfeature) - feature to be enabled
+
 Enables specified [app feature](https://github.com/shelepuginivan/lunatic/wiki/App-features).
 
->See: [`ApplicationFeature`](https://github.com/shelepuginivan/lunatic/wiki/Types#applicationfeature).
-
 ### `app.listen(port: number): http.Server`
+
+- `port`: `number` - port that the server will listen on
 
 Starts underlying [`http.Server`](https://nodejs.org/api/http.html#class-httpserver) on specified port. Essentially, this:
 
@@ -79,10 +86,12 @@ httpsServer.listen(443);
 
 ### `app.renderer(renderFunction: RenderFunction): LunaticServer`
 
+- `renderFunction`: [`RenderFunction`](https://github.com/shelepuginivan/lunatic/wiki/Types#renderfunction) - function that is used to render HTML templates
+
 Specifies [`RenderFunction`](https://github.com/shelepuginivan/lunatic/wiki/Types#renderfunction) that will be used in [`Response.render()`](https://github.com/shelepuginivan/lunatic/wiki/Response#resrendersource-string-options-recordstring-unknown-promisevoid) and [`Response.renderFile()`](https://github.com/shelepuginivan/lunatic/wiki/Response#resrenderfilepath-string-options-recordstring-unknown-promisevoid) for rendering HTML templates.
 
 ### `app.toggle(feature: ApplicationFeature): LunaticServer`
 
-Toggles specified [app feature](https://github.com/shelepuginivan/lunatic/wiki/App-features).
+- `feature`: [`ApplicationFeature`](https://github.com/shelepuginivan/lunatic/wiki/Types#applicationfeature) - feature to be toggled
 
->See: [`ApplicationFeature`](https://github.com/shelepuginivan/lunatic/wiki/Types#applicationfeature).
+Toggles specified [app feature](https://github.com/shelepuginivan/lunatic/wiki/App-features).
