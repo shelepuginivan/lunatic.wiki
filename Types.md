@@ -25,7 +25,7 @@ export interface CorsOptions {
 
 [`serveStatic`](https://github.com/shelepuginivan/lunatic/wiki/Middlewares#servestatic) middleware options.
 
-```
+```typescript
 export interface ServeStaticOptions {
     dotfiles?: 'allow' | 'forbid' | 'ignore'
     etag?: boolean
