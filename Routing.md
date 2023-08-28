@@ -27,9 +27,12 @@ app.get('/route', (req, res) => {
 });
 
 app.post('/route', (req, res) => {
-    res.status(200).json({ message: 'POST request' });
+    // You can use Status enum as shortcut
+    res.status(Status.Ok).json({ message: 'POST request' });
 });
 ```
+
+>See [Status](https://github.com/shelepuginivan/lunatic/wiki/Constants#status)
 
 You can use [`app.use()`](https://github.com/shelepuginivan/lunatic/wiki/Router#routerusearg1-string--requesthandler--router-arg2-requesthandler--router-router) method to handle all HTTP methods:
 
