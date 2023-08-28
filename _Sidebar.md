@@ -14,4 +14,5 @@
   - [Request](https://github.com/shelepuginivan/lunatic/wiki/Request)
   - [Response](https://github.com/shelepuginivan/lunatic/wiki/Response)
   - [Router](https://github.com/shelepuginivan/lunatic/wiki/Router)
+  - [Constants](https://github.com/shelepuginivan/lunatic/wiki/Constants)
   - [Types](https://github.com/shelepuginivan/lunatic/wiki/Types)
