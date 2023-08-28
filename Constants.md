@@ -15,3 +15,5 @@ is the equivalent of:
 ```typescript
 res.status(200).end()
 ```
+
+To learn more about response status codes, see [MDN documentation about HTTP status codes](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status)
